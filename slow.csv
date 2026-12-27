@@ -1,0 +1,5 @@
+ms,event,status
+0,wakeup,ok
+8,power,ok
+55,bridge_lock,ok
+71,present,ok

@@ -1,0 +1,4 @@
+ms,event,status
+0,probe,start
+2,clock,ready
+5,chip_id,ok
